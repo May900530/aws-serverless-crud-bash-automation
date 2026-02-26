@@ -244,7 +244,7 @@ aws lambda add-permission \
     --region eu-north-1
 ```
 
-#### 5. Configurar monitoreo con CloudWatch (Opcional)
+#### 5. Configurar monitoreo con CloudWatch (esto es Opcional) se puede hacer manualmente tambien
 ```bash
 cd scripts
 chmod +x setup-monitoring.sh
@@ -366,7 +366,6 @@ aws iam delete-role --role-name demo-lambda-exec-role
 - Implementar encriptación en DynamoDB
 
 ## Errores y Soluciones
-
 ### Error 1: "Unable to find module 'aws-sdk'"
 **Causa**: Node.js 18 no incluye aws-sdk preinstalado
 **Solución**: Cambiar runtime a Node.js 16 o incluir aws-sdk en el paquete de deployment
@@ -438,18 +437,8 @@ aws iam delete-role --role-name demo-lambda-exec-role
 - Documentation actualizada reduce fricción en onboarding
 - Cleanup automático previene deuda técnica y costos ocultos
 
-## Contribuciones
-
-Las contribuciones son bienvenidas. Para contribuir:
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
 
 ## Autor
-
 **Maisbeiby Ramon**
 - LinkedIn: [linkedin.com/in/maisbeiby-ramon](https://www.linkedin.com/in/maisbeiby-ramon-rosales-3ba49024b/)
 - GitHub: [@May900530](https://github.com/May900530)
@@ -462,15 +451,3 @@ Las contribuciones son bienvenidas. Para contribuir:
 - AWS CLI Reference por la documentación completa de comandos
 - Comunidad DevOps por compartir best practices
 - AWS Well-Architected Framework por los principios de diseño
-
----
-
-**Quick Start**:
-```bash
-# Clonar y navegar
-git clone https://github.com/May900530/aws-serverless-crud-demo.git
-cd aws-serverless-crud-demo
-
-# Seguir pasos de despliegue manual arriba
-# o ejecutar scripts de automatización
-```
